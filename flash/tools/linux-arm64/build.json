@@ -1,0 +1,13 @@
+{
+  "compiler": "c++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0\nCopyright (C) 2025 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "hardware_tested": false,
+  "libusb": {
+    "license": "LGPL-2.1-or-later",
+    "sha256": "5977fc950f8d1395ccea9bd48c06b3f808fd3c2c961b44b0c2e6e29fc3a70a85",
+    "url": "https://github.com/libusb/libusb/releases/download/v1.0.29/libusb-1.0.29.tar.bz2",
+    "version": "1.0.29"
+  },
+  "platform": "linux-arm64",
+  "sha256": "f1870752cbf15bfe244bc420dfb164973323b8a59605bca2e20d16148e0b057a",
+  "source_sha256": "e316d4f24cedfd45fb2f8103054f6cdb65a5beb15d32641801490aea61ccd819"
+}

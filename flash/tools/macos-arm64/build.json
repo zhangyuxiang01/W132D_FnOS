@@ -1,0 +1,13 @@
+{
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin",
+  "hardware_tested": false,
+  "libusb": {
+    "license": "LGPL-2.1-or-later",
+    "sha256": "5977fc950f8d1395ccea9bd48c06b3f808fd3c2c961b44b0c2e6e29fc3a70a85",
+    "url": "https://github.com/libusb/libusb/releases/download/v1.0.29/libusb-1.0.29.tar.bz2",
+    "version": "1.0.29"
+  },
+  "platform": "macos-arm64",
+  "sha256": "234921686df3d72381f6510501b1ded1568c369f39cc9fa71279b6a99b7ae11b",
+  "source_sha256": "e316d4f24cedfd45fb2f8103054f6cdb65a5beb15d32641801490aea61ccd819"
+}

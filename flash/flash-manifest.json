@@ -1,0 +1,64 @@
+{
+  "boot_components": {
+    "idbloader.img": {
+      "sector": 64,
+      "sha256": "0e7b975f651f173a788368d81dabbba20298fc51ac99e366575266091829e560",
+      "size": 176128
+    },
+    "u-boot.itb": {
+      "sector": 16384,
+      "sha256": "9d1eb9a58898f448fe89349527f79900d011970cd495542794c2b1c8613a49ce",
+      "size": 790528
+    }
+  },
+  "image_sha256": "6bb092ca182500471f27579b16a188c2bf7845a2b8a93785ae66d4bcbb0b3074",
+  "image_size": 6996099072,
+  "layout": {
+    "boot_size_mib": 512,
+    "idbloader_sector": 64,
+    "partition_offset_mib": 16,
+    "reserved_end_sector": 10240,
+    "reserved_start_sector": 7168,
+    "sector_size": 512,
+    "uboot_sector": 16384
+  },
+  "loader": {
+    "file": "loader.bin",
+    "sha256": "a9d99d180c193d9c168d34bf58a6952b1cdba5bc667a05db04d4c2268895062b"
+  },
+  "preserve_sectors": [
+    7168,
+    10240
+  ],
+  "schema": 1,
+  "sector_size": 512,
+  "segments": [
+    {
+      "file": "image-head.bin",
+      "sector": 0,
+      "sha256": "0dbde37d8c17e796c24ff551265fcf77ec8c61fa3bc7fd5d274e878107b6ca31",
+      "size": 3670016
+    },
+    {
+      "file": "image-system.bin",
+      "sector": 10240,
+      "sha256": "04dde6bb7ffd29de1a657177c1f9def626e5142c4bdedb9cb88c436b25bfdf99",
+      "size": 6990856192
+    }
+  ],
+  "tools": {
+    "linux-amd64": {
+      "file": "tools/linux-amd64/rkdeveloptool",
+      "sha256": "8ab7cb8c8c4d9b4105043843d4bc0c32909c134ac51db331e1449553f1f823fe"
+    },
+    "linux-arm64": {
+      "file": "tools/linux-arm64/rkdeveloptool",
+      "sha256": "f1870752cbf15bfe244bc420dfb164973323b8a59605bca2e20d16148e0b057a"
+    },
+    "macos-arm64": {
+      "file": "tools/macos-arm64/rkdeveloptool",
+      "sha256": "234921686df3d72381f6510501b1ded1568c369f39cc9fa71279b6a99b7ae11b"
+    }
+  },
+  "version": "20261217.fnos-rockchip.w132d.k736.r7"
+}

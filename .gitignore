@@ -1,0 +1,3 @@
+# GitHub rejects files larger than 100 MB.
+# 6.99 GB full system image is distributed separately (see README).
+flash/image-system.bin
