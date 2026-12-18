@@ -18,9 +18,12 @@ GitHub 普通 Git 仓库不允许单文件超过 100 MB，约 6.99 GB 的完整�
 
 **Release：** https://github.com/zhangyuxiang01/W132D_FnOS/releases/tag/r8-20261218
 
-请把以下三个分卷下载到同一目录：
+请把以下六个分卷下载到同一目录：
 
-- `image-system.bin.gz.000`（700 MiB）
+- `image-system.bin.gz.000a`（175 MiB）
+- `image-system.bin.gz.000b`（175 MiB）
+- `image-system.bin.gz.000c`（175 MiB）
+- `image-system.bin.gz.000d`（175 MiB）
 - `image-system.bin.gz.001`（700 MiB）
 - `image-system.bin.gz.002`（约 587 MiB）
 
