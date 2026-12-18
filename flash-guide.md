@@ -1,8 +1,8 @@
-# W132D fnOS R7 刷机指引
+# W132D fnOS R8 刷机指引
 
 适用：中兴 W132D（RK3528 / 2GB + 32GB eMMC）。
 
-- 固件版本：`20261217.fnos-rockchip.w132d.k736.r7`
+- 固件版本：`20261218.fnos-rockchip.w132d.k736.r8`
 - 固件目录：`flash\`
 - Windows 工具：`windows-tools\`
 
@@ -10,7 +10,7 @@
 
 > 本刷机包从内部 eMMC 扇区 0 开始整盘重写，会清空原有系统和配置；外接存储盘及原来的 `/vol1` 数据盘不会被刷写。可当作一台新设备首次初始化。
 >
-> R7 使用已验证可启动的 7.3.6 内核，暂不包含 H.264 硬件编码。已经内置权限兼容修复库和回收站处理逻辑；默认不启动缺少 `/dev/trim-trashbin` 的 `trim_trashbind.service`。
+> R8 使用已验证可启动的 7.3.6 内核，暂不包含 H.264 硬件编码。已内置权限兼容修复库（迁移到 `/usr/local/lib/fnos-hotfix`，避免 `/usr/trim` 更新后被删除）、启动文件保护同步脚本（`/boot` 置于 rootfs，启动分区挂载到 `/bootpart`，内核更新后自动恢复已知可用的 7.3.6 引导文件）和回收站处理逻辑；默认不启动缺少 `/dev/trim-trashbin` 的 `trim_trashbind.service`。本次更新修复了一些已知错误。
 
 ## 一、进入 MASKROM
 
@@ -56,7 +56,7 @@ Download image-system at 0x00002800...
 - `image-head.bin`：
   `0dbde37d8c17e796c24ff551265fcf77ec8c61fa3bc7fd5d274e878107b6ca31`
 - `image-system.bin`：
-  `04dde6bb7ffd29de1a657177c1f9def626e5142c4bdedb9cb88c436b25bfdf99`
+  `f533f31cefcf318975f917e497ee86a9c4312e6139dc4d326556ecf47a5e7ca3`
 - `loader.bin`：
   `a9d99d180c193d9c168d34bf58a6952b1cdba5bc667a05db04d4c2268895062b`
 

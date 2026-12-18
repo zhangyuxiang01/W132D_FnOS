@@ -42,7 +42,7 @@
     {
       "file": "image-system.bin",
       "sector": 10240,
-      "sha256": "04dde6bb7ffd29de1a657177c1f9def626e5142c4bdedb9cb88c436b25bfdf99",
+      "sha256": "f533f31cefcf318975f917e497ee86a9c4312e6139dc4d326556ecf47a5e7ca3",
       "size": 6990856192
     }
   ],
@@ -60,5 +60,5 @@
       "sha256": "234921686df3d72381f6510501b1ded1568c369f39cc9fa71279b6a99b7ae11b"
     }
   },
-  "version": "20261217.fnos-rockchip.w132d.k736.r7"
+  "version": "20261218.fnos-rockchip.w132d.k736.r8"
 }
